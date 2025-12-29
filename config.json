@@ -1,0 +1,10 @@
+{
+  "devMode": true,
+  "modbus": {
+    "port": "COM3",
+    "baudRate": 9600,
+    "slaveId": 1,
+    "pollIntervalMs": 100
+  },
+  "inputChannel": 0
+}
